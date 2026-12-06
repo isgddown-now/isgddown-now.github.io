@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -5,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>isGDDown - Is Geometry Dash Down? - Geometry Dash Server Status</title>
-    <meta name="description" content="Check whether Geometry Dash servers are up or down using multiple tests like leaderboards, account searching and more. isGDDown is an independent Geometry Dash server status checker.">
+    <meta name="description" content="Check whether Geometry Dash servers are up or down using five independent tests including leaderboards, account searching, level searching, comments and level downloads.">
     <meta name="theme-color" content="#252429">
 
     <link rel="canonical" href="https://isgddown-now.github.io/">
@@ -13,6 +14,7 @@
     <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
     <link rel="manifest" href="site.webmanifest">
+
     <link rel="alternate" hreflang="en" href="https://isgddown-now.github.io/">
     <link rel="alternate" hreflang="pl" href="https://isgddown-now.github.io/pl/">
     <link rel="alternate" hreflang="es" href="https://isgddown-now.github.io/es/">
@@ -24,95 +26,102 @@
     <meta property="og:type" content="website">
 
     <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
     {
-      "@type": "WebSite",
-      "@id": "https://isgddown-now.github.io",
-      "url": "https://isgddown-now.github.io",
-      "name": "isGDDown",
-      "alternateName": "Is Geometry Dash Down?",
-      "description": "Live Geometry Dash Server Status Tracker. Check if GD online services are down or experiencing outages."
-    },
-    {
-      "@type": "WebApplication",
-      "@id": "https://isgddown-now.github.io/#webapp",
-      "url": "https://isgddown-now.github.io",
-      "name": "isGDDown Server Status Checker",
-      "applicationCategory": "UtilityApplication",
-      "operatingSystem": "All",
-      "browserRequirements": "Requires JavaScript. Requires HTML5.",
-      "description": "An independent community-made tool checking Geometry Dash server availability."
-    },
-    {
-      "@type": "FAQPage",
-      "@id": "https://isgddown-now.github.io/#faq",
-      "mainEntity": [
+      "@context": "https://schema.org",
+      "@graph": [
         {
-          "@type": "Question",
-          "name": "How do I know if Geometry Dash servers are down?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "isGDDown checks five selected Geometry Dash online services. If all five checks succeed, the tested services appear operational. If some checks fail, the services may be partially unavailable. If all checks fail, the tested services appear to be down."
-          }
+          "@type": "WebSite",
+          "@id": "https://isgddown-now.github.io",
+          "url": "https://isgddown-now.github.io",
+          "name": "isGDDown",
+          "alternateName": "Is Geometry Dash Down?",
+          "description": "Live Geometry Dash Server Status Tracker. Check if GD online services are down or experiencing outages."
         },
         {
-          "@type": "Question",
-          "name": "How does isGDDown check server status?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The website requests a status report from its own backend, which checks selected Geometry Dash online services. It is an independent community-made checker, not an official RobTop Games status feed."
-          }
+          "@type": "WebApplication",
+          "@id": "https://isgddown-now.github.io/#webapp",
+          "url": "https://isgddown-now.github.io",
+          "name": "isGDDown Server Status Checker",
+          "applicationCategory": "UtilityApplication",
+          "operatingSystem": "All",
+          "browserRequirements": "Requires JavaScript. Requires HTML5.",
+          "description": "An independent community-made tool checking Geometry Dash server availability."
         },
         {
-          "@type": "Question",
-          "name": "Why can't I connect to Geometry Dash?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Connection problems can be caused by server-side issues, internet connectivity, or problems with a particular online service. If the checks are successful, try checking your connection and testing again later."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Why am I getting a Save Failed error?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "A save error does not necessarily mean all Geometry Dash servers are down. Check your connection and consult reliable Geometry Dash support information if the problem continues."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is isGDDown an official RobTop status checker?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. isGDDown is an independent, fan-made project. It is not affiliated with or endorsed by RobTop Games."
-          }
+          "@type": "FAQPage",
+          "@id": "https://isgddown-now.github.io/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How do I know if Geometry Dash servers are down?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "isGDDown checks five selected Geometry Dash online services. If all five checks succeed, the tested services appear operational. If some checks fail, the services may be partially unavailable. If all checks fail, the tested services appear to be down."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How does isGDDown check server status?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The website requests a status report from its own backend, which checks selected Geometry Dash online services. It is an independent community-made checker, not an official RobTop Games status feed."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Why can't I connect to Geometry Dash?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Connection problems can be caused by server-side issues, internet connectivity, or problems with a particular online service. If the checks are successful, try checking your connection and testing again later."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Why am I getting a Save Failed error?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A save error does not necessarily mean all Geometry Dash servers are down. Check your connection and consult reliable Geometry Dash support information if the problem continues."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is isGDDown an official RobTop status checker?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. isGDDown is an independent, fan-made project. It is not affiliated with or endorsed by RobTop Games."
+              }
+            }
+          ]
         }
       ]
     }
-  ]
-}
-</script>
+    </script>
 
+    <!-- OneSignal -->
     <script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
     <script>
-      window.OneSignalDeferred = window.OneSignalDeferred || [];
-      OneSignalDeferred.push(async function(OneSignal) {
-        await OneSignal.init({
-          appId: "2728e4fe-c579-4ff2-9e4a-d14a67a98c1b"
-        });
-      });
-    </script>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-MBSNH8QRR2"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+        window.OneSignalDeferred = window.OneSignalDeferred || [];
 
-  gtag('config', 'G-MBSNH8QRR2');
-</script>
+        OneSignalDeferred.push(async function(OneSignal) {
+            await OneSignal.init({
+                appId: "2728e4fe-c579-4ff2-9e4a-d14a67a98c1b"
+            });
+        });
+    </script>
+
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-MBSNH8QRR2"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+
+        function gtag() {
+            dataLayer.push(arguments);
+        }
+
+        gtag('js', new Date());
+        gtag('config', 'G-MBSNH8QRR2');
+    </script>
+
     <style>
         * {
             box-sizing: border-box;
@@ -197,19 +206,25 @@
             overflow-wrap: anywhere;
         }
 
-        .checking { color: #cbd5e1; }
-        .online { color: #4ade80; }
-        .offline { color: #f87171; }
+        .checking {
+            color: #cbd5e1;
+        }
+
+        .online {
+            color: #4ade80;
+        }
+
+        .offline {
+            color: #f87171;
+        }
+
+        .partial {
+            color: orange;
+        }
 
         #idk {
             color: #d1d5db;
             font-size: 0.8rem;
-            line-height: 1.5;
-        }
-
-        #wow {
-            color: white;
-            font-size: 2.0rem;
             line-height: 1.5;
         }
 
@@ -237,7 +252,9 @@
             text-align: center;
         }
 
-        .faq-item { margin-bottom: 24px; }
+        .faq-item {
+            margin-bottom: 24px;
+        }
 
         .faq-item h3 {
             font-size: 1rem;
@@ -267,7 +284,11 @@
             text-align: center;
         }
 
-        #lvlcheck, #acccheck, #leaderboardcheck, #commentcheck, #lvlsearch {
+        #lvlcheck,
+        #acccheck,
+        #leaderboardcheck,
+        #commentcheck,
+        #lvlsearch {
             border: 5px solid gray;
             letter-spacing: 1px;
             font-weight: bolder;
@@ -278,6 +299,7 @@
             color: gray;
             padding: 50px;
             text-align: center;
+            overflow-wrap: anywhere;
         }
 
         .language-switcher {
@@ -300,7 +322,9 @@
             transition: background 0.2s ease;
         }
 
-        .language-button:hover { background: #403e48; }
+        .language-button:hover {
+            background: #403e48;
+        }
 
         .language-arrow {
             margin-left: 4px;
@@ -324,7 +348,9 @@
             z-index: 1000;
         }
 
-        .language-menu[hidden] { display: none; }
+        .language-menu[hidden] {
+            display: none;
+        }
 
         .language-menu a {
             display: block;
@@ -341,11 +367,18 @@
             outline: none;
         }
 
-        .spin-once { animation: rotation 1s ease-in-out; }
+        .spin-once {
+            animation: rotation 1s ease-in-out;
+        }
 
         @keyframes rotation {
-            from { transform: rotate(0deg); }
-            to { transform: rotate(360deg); }
+            from {
+                transform: rotate(0deg);
+            }
+
+            to {
+                transform: rotate(360deg);
+            }
         }
 
         .footer {
@@ -361,28 +394,62 @@
                 padding-right: 14px;
             }
 
-            .status-box { font-size: 1.1rem; }
+            .status-box {
+                font-size: 1.1rem;
+            }
+
+            #lvlcheck,
+            #acccheck,
+            #leaderboardcheck,
+            #commentcheck,
+            #lvlsearch {
+                font-size: 1rem;
+                padding: 35px 12px;
+            }
         }
     </style>
 
-    <script src="https://analytics.ahrefs.com/analytics.js" data-key="hYse2ox374o8jXSWQrDxgA" async></script>
+    <script src="https://analytics.ahrefs.com/analytics.js"
+            data-key="hYse2ox374o8jXSWQrDxgA"
+            async></script>
 </head>
 
 <body>
     <h1 id="title">Geometry Dash Server Status</h1>
 
     <nav class="toolbar" aria-label="Website actions">
-        <img src="tt.png" id="tiktok" alt="Visit isGDDown on TikTok" role="link" tabindex="0">
+        <img src="tt.png"
+             id="tiktok"
+             alt="Visit isGDDown on TikTok"
+             role="link"
+             tabindex="0">
 
-        <button id="enableNotifications" type="button" aria-label="Enable notifications">🔔</button>
+        <button id="enableNotifications"
+                type="button"
+                aria-label="Enable notifications">
+            🔔
+        </button>
 
-        <img src="refresh.png" id="refresh" alt="Refresh server status" role="button" tabindex="0">
+        <img src="refresh.png"
+             id="refresh"
+             alt="Refresh server status"
+             role="button"
+             tabindex="0">
 
-        <img src="discord.png" id="discord" alt="Join the isGDDown Discord" role="link" tabindex="0">
+        <img src="discord.png"
+             id="discord"
+             alt="Join the isGDDown Discord"
+             role="link"
+             tabindex="0">
 
         <div class="language-switcher">
-            <button class="language-button" id="languageButton" aria-expanded="false" aria-controls="languageMenu" type="button">
-                🇬🇧<span id="currentLanguage">English</span>
+            <button class="language-button"
+                    id="languageButton"
+                    aria-expanded="false"
+                    aria-controls="languageMenu"
+                    type="button">
+                🇬🇧
+                <span id="currentLanguage">English</span>
                 <span class="language-arrow">⌄</span>
             </button>
 
@@ -392,26 +459,40 @@
                 <a href="/es/" lang="es">🇪🇸 Español</a>
             </div>
         </div>
-        </div>
     </nav>
 
+    <!-- Existing OneSignal notification button handler -->
     <script src="pushntf.js"></script>
 
     <main class="card">
-        <img src="font.png" id="h1" alt="Is Geometry Dash Down?">
+        <img src="font.png"
+             id="h1"
+             alt="Is Geometry Dash Down?">
 
-        <div id="status-box" class="status-box checking" role="status" aria-live="polite">
-            Checking Geometry Dash Server Status....
+        <div id="status-box"
+             class="status-box checking"
+             role="status"
+             aria-live="polite">
+            Checking Geometry Dash Server Status...
         </div>
     </main>
 
-    <p id="lvlcheck">Checking Level Download Status...</p><br>
-    <p id="acccheck">Checking Account Searching Status...</p><br>
-    <p id="lvlsearch">Checking Level Searching...</p><br>
-    <p id="leaderboardcheck">Checking Leaderboards...</p><br>
+    <p id="lvlcheck">Checking Level Download Status...</p>
+    <br>
+
+    <p id="acccheck">Checking Account Searching Status...</p>
+    <br>
+
+    <p id="lvlsearch">Checking Level Searching...</p>
+    <br>
+
+    <p id="leaderboardcheck">Checking Leaderboards...</p>
+    <br>
+
     <p id="commentcheck">Checking The Comment Section...</p>
     <br>
-    <p id="idk">Checking server status...</p>
+
+    <p id="idk">Loading last check information...</p>
 
     <p id="information">
         isGDDown is an independent Geometry Dash server status checker.
@@ -426,10 +507,10 @@
         <article class="faq-item">
             <h3>How do I know if Geometry Dash servers are down?</h3>
             <p>
-                isGDDown checks several selected online services. If all checks succeed,
-                the tested services appear operational. If some checks fail, some services
-                may be experiencing problems. If all checks fail, the tested services may
-                be unavailable.
+                isGDDown checks five selected online services. If all checks succeed,
+                the tested services appear operational. If some checks fail, some
+                services may be experiencing problems. If all checks fail, the tested
+                services may be unavailable.
             </p>
         </article>
 
@@ -445,26 +526,28 @@
         <article class="faq-item">
             <h3>Why can't I connect to Geometry Dash?</h3>
             <p>
-                Connection problems can have different causes, including server-side issues,
-                internet connectivity, or problems with a particular online service. If
-                the checks are successful, try checking your connection and testing again later.
+                Connection problems can have different causes, including server-side
+                issues, internet connectivity, or problems with a particular online
+                service. If the checks are successful, try checking your connection
+                and testing again later.
             </p>
         </article>
 
         <article class="faq-item">
             <h3>Why am I getting a "Save Failed" error?</h3>
             <p>
-                A save error does not necessarily mean all Geometry Dash servers are down.
-                It may have several causes. Check that your connection is working and consult
-                reliable Geometry Dash support information if the problem continues.
+                A save error does not necessarily mean all Geometry Dash servers are
+                down. It may have several causes. Check that your connection is working
+                and consult reliable Geometry Dash support information if the problem
+                continues.
             </p>
         </article>
 
         <article class="faq-item">
             <h3>Is isGDDown an official RobTop status checker?</h3>
             <p>
-                No. isGDDown is an independent, fan-made project. It is not affiliated with
-                or endorsed by RobTop Games.
+                No. isGDDown is an independent, fan-made project. It is not affiliated
+                with or endorsed by RobTop Games.
             </p>
         </article>
 
@@ -484,8 +567,8 @@
         <article class="faq-item">
             <h3>Can I copy or embed this website?</h3>
             <p>
-                Please respect the creator's work and do not present copied content as your own.
-                If you reference isGDDown, link to the original website.
+                Please respect the creator's work and do not present copied content
+                as your own. If you reference isGDDown, link to the original website.
             </p>
         </article>
     </section>
@@ -501,11 +584,11 @@
     </footer>
 
     <script>
-        let Report = 0;
-        let ifchecking = false;
+        const API = "https://isgddownapi.vercel.app/api/status.js";
 
         const statusBox = document.getElementById("status-box");
-        const date = document.getElementById("idk");
+        const dateElement = document.getElementById("idk");
+
         const tiktokBtn = document.getElementById("tiktok");
         const discordBtn = document.getElementById("discord");
         const refreshBtn = document.getElementById("refresh");
@@ -516,39 +599,39 @@
         const leaderboardcheck = document.getElementById("leaderboardcheck");
         const commentcheck = document.getElementById("commentcheck");
 
-        const API = "https://mute-tree-5cba.kebab67123.workers.dev";
+        let ifchecking = false;
 
         const services = [
             {
-                endpoint: "/level",
+                key: "level",
                 element: lvlcheck,
                 loading: "Checking Level Download Status...",
                 online: "Level Download Is Operational!",
                 offline: "Level Download Does Not Work!"
             },
             {
-                endpoint: "/account",
+                key: "account",
                 element: acccheck,
                 loading: "Checking Account Searching Status...",
                 online: "Account Search Is Operational!",
                 offline: "Account Searching Does Not Work!"
             },
             {
-                endpoint: "/search",
+                key: "search",
                 element: lvlsearch,
                 loading: "Checking Level Searching...",
                 online: "Level Searching Is Operational!",
                 offline: "Level Searching Does Not Work!"
             },
             {
-                endpoint: "/status",
+                key: "leaderboard",
                 element: leaderboardcheck,
                 loading: "Checking Leaderboards...",
                 online: "Leaderboards Are Operational!",
                 offline: "Leaderboards Do Not Work!"
             },
             {
-                endpoint: "/comments",
+                key: "comments",
                 element: commentcheck,
                 loading: "Checking The Comment Section...",
                 online: "Comments Are Operational!",
@@ -556,36 +639,70 @@
             }
         ];
 
-        async function checkService(service) {
+        function setServiceStatus(service, state) {
             const element = service.element;
-            element.textContent = service.loading;
-            element.style.color = "gray";
 
-            try {
-                const response = await fetch(API + service.endpoint, {
-                    cache: "no-store"
-                });
-
-                if (!response.ok) {
-                    throw new Error("HTTP " + response.status);
-                }
-
-                const data = await response.json();
-
-                if (data.online === true) {
-                    element.textContent = service.online;
-                    element.style.color = "lightgreen";
-                    return true;
-                }
-
+            if (state === "up") {
+                element.textContent = service.online;
+                element.style.color = "lightgreen";
+                element.style.borderColor = "lightgreen";
+            } else if (state === "down") {
                 element.textContent = service.offline;
-                element.style.color = "red";
-                return false;
-            } catch (error) {
-                element.textContent = "Unable to check this service!";
-                element.style.color = "red";
-                console.error(service.endpoint, error);
-                return false;
+                element.style.color = "#f87171";
+                element.style.borderColor = "#f87171";
+            } else {
+                element.textContent = service.loading.replace(
+                    "Checking",
+                    "Unable to verify"
+                );
+                element.style.color = "gray";
+                element.style.borderColor = "gray";
+            }
+        }
+
+        function formatDate(dateString) {
+            if (!dateString) {
+                return "Last check time unavailable.";
+            }
+
+            const date = new Date(dateString);
+
+            if (Number.isNaN(date.getTime())) {
+                return "Last check time unavailable.";
+            }
+
+            return "Last checked at: " +
+                new Intl.DateTimeFormat("en-US", {
+                    year: "numeric",
+                    month: "long",
+                    day: "numeric",
+                    hour: "2-digit",
+                    minute: "2-digit",
+                    second: "2-digit",
+                    hour12: false,
+                    timeZoneName: "short"
+                }).format(date);
+        }
+
+        function showMainStatus(data) {
+            statusBox.className = "status-box";
+
+            if (data.state === "up") {
+                statusBox.classList.add("online");
+                statusBox.textContent =
+                    "🟢 Geometry Dash Is Operational!";
+            } else if (data.state === "partial") {
+                statusBox.classList.add("partial");
+                statusBox.textContent =
+                    "🟠 Geometry Dash Is Partially Down!";
+            } else if (data.state === "down") {
+                statusBox.classList.add("offline");
+                statusBox.textContent =
+                    "🔴 Geometry Dash Is Down!";
+            } else {
+                statusBox.classList.add("checking");
+                statusBox.textContent =
+                    "⚪ Unable to determine server status.";
             }
         }
 
@@ -594,53 +711,71 @@
 
             ifchecking = true;
             refreshBtn.classList.add("spin-once");
+
             statusBox.className = "status-box checking";
             statusBox.textContent = "Loading server status...";
-            statusBox.style.color = "gray";
-            date.textContent = "Checking server status...";
-            Report = 0;
+            dateElement.textContent = "Retrieving latest status report...";
+
+            services.forEach(service => {
+                service.element.textContent = service.loading;
+                service.element.style.color = "gray";
+                service.element.style.borderColor = "gray";
+            });
 
             try {
-                const results = await Promise.all(
-                    services.map(service => checkService(service))
-                );
+                const response = await fetch(API, {
+                    method: "GET",
+                    cache: "no-store",
+                    headers: {
+                        "Accept": "application/json"
+                    }
+                });
 
-                Report = results.filter(Boolean).length;
-
-                const now = new Date();
-                date.textContent = "Last checked at: " +
-                    new Intl.DateTimeFormat("en-US", {
-                        year: "numeric",
-                        month: "long",
-                        day: "numeric",
-                        hour: "2-digit",
-                        minute: "2-digit",
-                        second: "2-digit",
-                        hour12: false
-                    }).format(now);
-
-                if (Report === 5) {
-                    statusBox.className = "status-box online";
-                    statusBox.style.color = "lightgreen";
-                    statusBox.textContent =
-                        "🟢 Geometry Dash Is Operational!";
-                } else if (Report === 0) {
-                    statusBox.className = "status-box offline";
-                    statusBox.style.color = "#f87171";
-                    statusBox.textContent =
-                        "🔴 Geometry Dash Is Down!";
-                } else {
-                    statusBox.className = "status-box offline";
-                    statusBox.style.color = "orange";
-                    statusBox.textContent =
-                        "🟠 Geometry Dash Is Partially Down!";
+                if (!response.ok) {
+                    throw new Error("API returned HTTP " + response.status);
                 }
 
-                console.log("Operational services:", Report, "/ 5");
+                const data = await response.json();
+
+                if (!data || !data.endpoints) {
+                    throw new Error("Invalid API response");
+                }
+
+                // Update all five service indicators from one API response.
+                services.forEach(service => {
+                    const endpoint = data.endpoints[service.key];
+
+                    setServiceStatus(
+                        service,
+                        endpoint ? endpoint.state : "unknown"
+                    );
+                });
+
+                // Update the main status.
+                showMainStatus(data);
+
+                // Use the backend timestamp, not the browser time.
+                dateElement.textContent = formatDate(data.lastCheck);
+
+                console.log(
+                    "isGDDown status:",
+                    data.state,
+                    data.boomlings + "/" + data.total
+                );
+
             } catch (error) {
                 statusBox.className = "status-box checking";
-                statusBox.textContent = "Unable to check server status";
-                console.error(error);
+                statusBox.textContent = "Unable to check server status.";
+
+                dateElement.textContent =
+                    "Could not retrieve the latest status report.";
+
+                services.forEach(service => {
+                    setServiceStatus(service, "unknown");
+                });
+
+                console.error("isGDDown API error:", error);
+
             } finally {
                 ifchecking = false;
                 refreshBtn.classList.remove("spin-once");
@@ -657,6 +792,7 @@
 
         function addKeyboardActivation(element, action) {
             element.addEventListener("click", action);
+
             element.addEventListener("keydown", function(event) {
                 if (event.key === "Enter" || event.key === " ") {
                     event.preventDefault();
@@ -669,15 +805,26 @@
         addKeyboardActivation(discordBtn, dcredirect);
         addKeyboardActivation(refreshBtn, sprawdzGD);
 
+        // Initial status request.
         window.addEventListener("DOMContentLoaded", sprawdzGD);
 
+        // Read the latest cached backend status every 60 seconds.
+        // This does NOT trigger a new Boomlings check.
+        setInterval(sprawdzGD, 60000);
+
+        // Language menu.
         const languageButton = document.getElementById("languageButton");
         const languageMenu = document.getElementById("languageMenu");
 
         languageButton.addEventListener("click", () => {
             const isOpen =
                 languageButton.getAttribute("aria-expanded") === "true";
-            languageButton.setAttribute("aria-expanded", String(!isOpen));
+
+            languageButton.setAttribute(
+                "aria-expanded",
+                String(!isOpen)
+            );
+
             languageMenu.hidden = isOpen;
         });
 
