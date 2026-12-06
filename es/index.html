@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -57,7 +58,7 @@
               "name": "¿Cómo puedo saber si los servidores de Geometry Dash no están disponibles?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": " Arriba hay varias pruebas. Si todas las pruebas indican que el juego funciona, «Geometry Dash» funciona plenamente; si entre 2 y 4 pruebas han dado resultado positivo, el juego funciona parcialmente; si ninguna de las funciones funciona, el juego no está disponible en absoluto. La lista de pruebas se encuentra más arriba."
+                "text": "isGDDown realiza cinco pruebas independientes. Si todas funcionan, los servicios comprobados están operativos. Si algunas fallan, el estado es parcial. Si todas fallan, los servicios comprobados no están disponibles."
               }
             },
             {
@@ -209,11 +210,6 @@
             font-size: 0.8rem;
             line-height: 1.5;
         }
-        #wow {
-            color: white;
-            font-size:2.0rem;
-            line-height: 1.5;
-        }
 
         #information {
             width: 100%;
@@ -270,142 +266,103 @@
             margin-top: 10px;
             text-align: center;
         }
-        #lvlcheck{
-  border: 5px solid gray;
-  letter-spacing: 1px;
-  font-weight: bolder;
-  border-radius: 10px;
-  font-size: 1.35rem;
-  text-transform: uppercase;
-  margin: auto;  
-  color: gray;
-  padding: 50px;
-  text-align: center;
-}
-#acccheck{
-  border: 5px solid gray;
-  letter-spacing: 1px;
-  font-weight: bolder;
-  border-radius: 10px;
-  font-size: 1.35rem;
-  text-transform: uppercase;
-  margin: auto;  
-  color: gray;
-  padding: 50px;
-  text-align: center;
-}
-#leaderboardcheck{
-  border: 5px solid gray;
-  letter-spacing: 1px;
-  font-weight: bolder;
-  border-radius: 10px;
-  font-size: 1.35rem;
-  text-transform: uppercase;
-  margin: auto;  
-  color: gray;
-  padding: 50px;
-  text-align: center;
-}
-#commentcheck{
-  border: 5px solid gray;
-  letter-spacing: 1px;
-  font-weight: bolder;
-  border-radius: 10px;
-  font-size: 1.35rem;
-  text-transform: uppercase;
-  margin: auto;  
-  color: gray;
-  padding: 50px;
-  text-align: center;
-}
-#lvlsearch{
-  border: 5px solid gray;
-  letter-spacing: 1px;
-  font-weight: bolder;
-  border-radius: 10px;
-  font-size: 1.35rem;
-  text-transform: uppercase;
-  margin: auto;  
-  color: gray;
-  padding: 50px;
-  text-align: center;
-}
-.language-switcher {
-  position: relative;
-  display: inline-block;
-  font-family: inherit;
-}
 
-.language-button {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  padding: 10px 14px;
-  color: #fff;
-  background: #302f36;
-  border: 1px solid #48464f;
-  border-radius: 10px;
-  cursor: pointer;
-  font: inherit;
-  transition: background 0.2s ease;
-}
+        #lvlcheck,
+        #acccheck,
+        #leaderboardcheck,
+        #commentcheck,
+        #lvlsearch {
+            border: 5px solid gray;
+            letter-spacing: 1px;
+            font-weight: bolder;
+            border-radius: 10px;
+            font-size: 1.1rem;
+            text-transform: uppercase;
+            margin: auto;
+            color: gray;
+            padding: 25px 12px;
+            text-align: center;
+            overflow-wrap: anywhere;
+        }
 
-.language-button:hover {
-  background: #403e48;
-}
+        .language-switcher {
+            position: relative;
+            display: inline-block;
+            font-family: inherit;
+        }
 
-.language-arrow {
-  margin-left: 4px;
-  transition: transform 0.2s ease;
-}
+        .language-button {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 10px 14px;
+            color: #fff;
+            background: #302f36;
+            border: 1px solid #48464f;
+            border-radius: 10px;
+            cursor: pointer;
+            font: inherit;
+            transition: background 0.2s ease;
+        }
 
-.language-button[aria-expanded="true"] .language-arrow {
-  transform: rotate(180deg);
-}
+        .language-button:hover {
+            background: #403e48;
+        }
 
-.language-menu {
-  position: absolute;
-  top: calc(100% + 8px);
-  right: 0;
-  min-width: 10px;
-  padding: 5px;
-  background: #302f36;
-  border: 1px solid #48464f;
-  border-radius: 10px;
-  box-shadow: 0 8px 24px #0005;
-  z-index: 1000;
-}
+        .language-arrow {
+            margin-left: 4px;
+            transition: transform 0.2s ease;
+        }
 
-.language-menu[hidden] {
-  display: none;
-}
+        .language-button[aria-expanded="true"] .language-arrow {
+            transform: rotate(180deg);
+        }
 
-.language-menu a {
-  display: block;
-  padding: 10px;
-  color: #fff;
-  text-decoration: none;
-  border-radius: 7px;
-  white-space: nowrap;
-}
+        .language-menu {
+            position: absolute;
+            top: calc(100% + 8px);
+            right: 0;
+            min-width: 130px;
+            padding: 5px;
+            background: #302f36;
+            border: 1px solid #48464f;
+            border-radius: 10px;
+            box-shadow: 0 8px 24px #0005;
+            z-index: 1000;
+        }
 
-.language-menu a:hover,
-.language-menu a:focus-visible {
-  background: #48464f;
-  outline: none;
-}
-.spin-once {
-  animation: rotation 1s ease-in-out;
-}
+        .language-menu[hidden] {
+            display: none;
+        }
 
-@keyframes rotation {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}
+        .language-menu a {
+            display: block;
+            padding: 10px;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 7px;
+            white-space: nowrap;
+        }
+
+        .language-menu a:hover,
+        .language-menu a:focus-visible {
+            background: #48464f;
+            outline: none;
+        }
+
+        .spin-once {
+            animation: rotation 1s ease-in-out;
+        }
+
+        @keyframes rotation {
+            from {
+                transform: rotate(0deg);
+            }
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
         .footer {
             margin-top: 35px;
             font-size: 0.8rem;
@@ -422,6 +379,15 @@
             .status-box {
                 font-size: 1.1rem;
             }
+
+            #lvlcheck,
+            #acccheck,
+            #leaderboardcheck,
+            #commentcheck,
+            #lvlsearch {
+                font-size: 0.95rem;
+                padding: 20px 10px;
+            }
         }
     </style>
 </head>
@@ -430,8 +396,6 @@
     <h1 id="title">Estado de los servidores de Geometry Dash</h1>
 
     <nav class="toolbar" aria-label="Acciones del sitio">
-
-       
         <img src="../tt.png" id="tiktok"
              alt="Visita isGDDown en TikTok"
              role="link" tabindex="0">
@@ -446,7 +410,8 @@
         <img src="../discord.png" id="discord"
              alt="Únete al Discord de isGDDown"
              role="link" tabindex="0">
-             <div class="language-switcher">
+
+        <div class="language-switcher">
             <button class="language-button"
                     id="languageButton"
                     aria-expanded="false"
@@ -461,12 +426,10 @@
                 <a href="/pl/" lang="pl">🇵🇱 Polski</a>
                 <a href="/es/" lang="es" aria-current="page">🇪🇸 Español</a>
             </div>
-            
-        
+        </div>
     </nav>
 
     <script src="../pushntf.js"></script>
-    
 
     <main class="card">
         <img src="../font.png" id="h1"
@@ -476,29 +439,24 @@
              role="status" aria-live="polite">
             Comprobando el estado de los servidores de Geometry Dash...
         </div>
-        <p id="lvlcheck">
-        Comprobando el estado de descarga del nivel...
-    </p><br><p id="acccheck">
-        Consultar el estado de la búsqueda de la cuenta...
-    </p><br>
-    </p><p id="lvlsearch">
-        Comprobando la búsqueda de nivel...
-    </p><br>
-    </p><p id="leaderboardcheck">
-        Revisando las clasificaciones...
-    </p><br>
-    </p><p id="commentcheck">
-        Revisando la sección de comentarios...
-    </p>
-    <br>
-    <br>
-    <p id="idk">Comprobando el estado del servidor...</p>
-<br>
-        
+
+        <p id="lvlcheck">Comprobando la descarga de niveles...</p>
+        <br>
+
+        <p id="acccheck">Comprobando la búsqueda de cuentas...</p>
+        <br>
+
+        <p id="lvlsearch">Comprobando la búsqueda de niveles...</p>
+        <br>
+
+        <p id="leaderboardcheck">Comprobando las clasificaciones...</p>
+        <br>
+
+        <p id="commentcheck">Comprobando la sección de comentarios...</p>
+        <br><br>
+
+        <p id="idk">Esperando la primera comprobación...</p>
     </main>
-    
-<br>
-    <p id="idk">Comprobando el estado del servidor...</p>
 
     <p id="information">
         isGDDown es una herramienta independiente para comprobar el estado
@@ -514,7 +472,11 @@
         <article class="faq-item">
             <h3>¿Cómo puedo saber si Geometry Dash no funciona?</h3>
             <p>
-                Arriba hay varias pruebas. Si todas las pruebas indican que el juego funciona, «Geometry Dash» funciona plenamente; si entre 2 y 4 pruebas han dado resultado positivo, el juego funciona parcialmente; si ninguna de las funciones funciona, el juego no está disponible en absoluto. La lista de pruebas se encuentra más arriba.
+                isGDDown realiza cinco pruebas independientes. Si todas
+                funcionan, los servicios comprobados están operativos.
+                Si algunas fallan, el estado es parcial. Si todas fallan,
+                los servicios comprobados no están disponibles.
+                La lista de pruebas aparece más arriba.
             </p>
         </article>
 
@@ -592,179 +554,203 @@
     </footer>
 
     <script>
+        const API_URL = "https://isgddownapi.vercel.app/api/status.js";
+
         const statusBox = document.getElementById("status-box");
-        const date = document.getElementById("idk");
+        const dateElement = document.getElementById("idk");
+
         const tiktokBtn = document.getElementById("tiktok");
         const discordBtn = document.getElementById("discord");
         const refreshBtn = document.getElementById("refresh");
-        const lastdownp = document.getElementById("lastoutage");
-let ifchecking = false;
+
+        const lvlcheck = document.getElementById("lvlcheck");
+        const acccheck = document.getElementById("acccheck");
+        const lvlsearch = document.getElementById("lvlsearch");
+        const leaderboardcheck = document.getElementById("leaderboardcheck");
+        const commentcheck = document.getElementById("commentcheck");
+
+        let ifchecking = false;
+
+        const serviceElements = {
+            level: {
+                element: lvlcheck,
+                loading: "Comprobando la descarga de niveles...",
+                up: "¡La descarga de niveles funciona correctamente!",
+                down: "¡La descarga de niveles no funciona!",
+                unknown: "No se puede comprobar la descarga de niveles."
+            },
+            account: {
+                element: acccheck,
+                loading: "Comprobando la búsqueda de cuentas...",
+                up: "¡La búsqueda de cuentas funciona correctamente!",
+                down: "¡La búsqueda de cuentas no funciona!",
+                unknown: "No se puede comprobar la búsqueda de cuentas."
+            },
+            search: {
+                element: lvlsearch,
+                loading: "Comprobando la búsqueda de niveles...",
+                up: "¡La búsqueda de niveles funciona correctamente!",
+                down: "¡La búsqueda de niveles no funciona!",
+                unknown: "No se puede comprobar la búsqueda de niveles."
+            },
+            leaderboard: {
+                element: leaderboardcheck,
+                loading: "Comprobando las clasificaciones...",
+                up: "¡Las clasificaciones funcionan correctamente!",
+                down: "¡Las clasificaciones no funcionan!",
+                unknown: "No se pueden comprobar las clasificaciones."
+            },
+            comments: {
+                element: commentcheck,
+                loading: "Comprobando la sección de comentarios...",
+                up: "¡Los comentarios funcionan correctamente!",
+                down: "¡Los comentarios no funcionan!",
+                unknown: "No se puede comprobar la sección de comentarios."
+            }
+        };
+
+        function setServiceState(name, state) {
+            const service = serviceElements[name];
+            if (!service) return;
+
+            const element = service.element;
+
+            if (state === "up") {
+                element.textContent = service.up;
+                element.style.color = "lightgreen";
+                element.style.borderColor = "lightgreen";
+            } else if (state === "down") {
+                element.textContent = service.down;
+                element.style.color = "red";
+                element.style.borderColor = "red";
+            } else {
+                element.textContent = service.unknown;
+                element.style.color = "gray";
+                element.style.borderColor = "gray";
+            }
+        }
+
+        function setLoadingState() {
+            for (const service of Object.values(serviceElements)) {
+                service.element.textContent = service.loading;
+                service.element.style.color = "gray";
+                service.element.style.borderColor = "gray";
+            }
+
+            statusBox.className = "status-box checking";
+            statusBox.style.color = "gray";
+            statusBox.textContent = "Comprobando el estado de Geometry Dash...";
+            dateElement.textContent = "Actualizando el estado del servidor...";
+        }
+
+        function formatDate(dateString) {
+            if (!dateString) return null;
+
+            const parsedDate = new Date(dateString);
+
+            if (Number.isNaN(parsedDate.getTime())) {
+                return null;
+            }
+
+            return new Intl.DateTimeFormat("es-ES", {
+                year: "numeric",
+                month: "long",
+                day: "numeric",
+                hour: "2-digit",
+                minute: "2-digit",
+                second: "2-digit",
+                hour12: false
+            }).format(parsedDate);
+        }
+
+        function updateMainStatus(state) {
+            statusBox.className = "status-box";
+
+            if (state === "up") {
+                statusBox.classList.add("online");
+                statusBox.style.color = "lightgreen";
+                statusBox.textContent = "🟢 ¡Geometry Dash está operativo!";
+            } else if (state === "partial") {
+                statusBox.classList.add("offline");
+                statusBox.style.color = "orange";
+                statusBox.textContent = "🟠 ¡Geometry Dash está parcialmente caído!";
+            } else if (state === "down") {
+                statusBox.classList.add("offline");
+                statusBox.style.color = "red";
+                statusBox.textContent = "🔴 ¡Geometry Dash no está disponible!";
+            } else {
+                statusBox.classList.add("checking");
+                statusBox.style.color = "gray";
+                statusBox.textContent = "⚪ No se puede determinar el estado de Geometry Dash.";
+            }
+        }
 
         async function sprawdzGD() {
-           if (ifchecking == false){
+            if (ifchecking) return;
+
             ifchecking = true;
-            lvlcheck.innerHTML = "Comprobando el estado de descarga del nivel...";
-            acccheck.innerHTML = "Consultar el estado de la búsqueda de la cuenta...";
-            lvlsearch.innerHTML = "Estado de búsqueda de nivel...";
-            commentcheck.innerHTML = "Comprobando el estado de la sección de comentarios...";
-            leaderboardcheck.innerHTML = "Comprobando el estado de la clasificación...";
+            refreshBtn.classList.remove("spin-once");
+            void refreshBtn.offsetWidth;
+            refreshBtn.classList.add("spin-once");
 
-            lvlcheck.style.color = "gray";
-            acccheck.style.color = "gray";
-            lvlsearch.style.color = "gray";
-            leaderboardcheck.style.color = "gray";
-            commentcheck.style.color = "gray";
+            setLoadingState();
 
-            refreshBtn.classList.add('spin-once');
-           
-            statusBox.className = "status-box checking";
-            statusBox.innerText = "Cargando estado del servidor...";
-            statusBox.style.color = "gray";
-            Report = 0;
             try {
-                const response = await fetch(
-                    "https://mute-tree-5cba.kebab67123.workers.dev/status",
-                    { cache: "no-store" }
-                )
-                 const data = await response.json();
-                
-                
+                const response = await fetch(API_URL, {
+                    method: "GET",
+                    cache: "no-store"
+                });
+
                 if (!response.ok) {
-                    throw new Error("Status request failed");
+                    throw new Error("Error HTTP: " + response.status);
                 }
-               
-                const now = new Date();
 
-                const formattedDate = new Intl.DateTimeFormat("es-ES", {
-                    year: "numeric",
-                    month: "long",
-                    day: "numeric",
-                    hour: "2-digit",
-                    minute: "2-digit",
-                    second: "2-digit",
-                    hour12: false
-                }).format(now);
+                const data = await response.json();
 
-                date.innerHTML = "Consultado por última vez en: " + formattedDate;
+                if (!data || !data.endpoints) {
+                    throw new Error("La respuesta de la API no contiene los datos esperados.");
+                }
 
-                if (data.online) {
-                    
-                    leaderboardcheck.innerHTML = "¡Las tablas de clasificación ya están operativas!";
-                    leaderboardcheck.style.color = "lightgreen";
-                    Report += 1;
-                    console.log("Leaderboard")
-        
+                for (const name of Object.keys(serviceElements)) {
+                    const endpoint = data.endpoints[name];
+                    const state = endpoint && endpoint.state
+                        ? endpoint.state
+                        : "unknown";
+
+                    setServiceState(name, state);
+                }
+
+                updateMainStatus(data.state || "unknown");
+
+                const formattedDate = formatDate(data.lastCheck);
+
+                if (formattedDate) {
+                    dateElement.textContent =
+                        "Última comprobación: " + formattedDate;
                 } else {
-                    
-                    leaderboardcheck.innerHTML = "¡Las tablas de clasificación NO están operativas!";
-                    leaderboardcheck.style.color = "red";
+                    dateElement.textContent =
+                        "La API no ha proporcionado la fecha de la última comprobación.";
                 }
+
+                console.log("isGDDown status:", data);
 
             } catch (error) {
-                statusBox.className = "status-box checking";
-                leaderboardcheck.innerHTML = "¡No se pueden consultar las clasificaciones!";
-                leaderboardcheck.style.color = "red";
-                console.log(error);
+                console.error("Error al comprobar Geometry Dash:", error);
 
-            } finally {
-                
-            }
-        try{
-                const response = await fetch(
-                    "https://mute-tree-5cba.kebab67123.workers.dev/level",
-                    { cache: "no-store" }
-                )
+                updateMainStatus("unknown");
 
-                const data = await response.json();
-                if (data.online) {
-                    lvlsearch.style.color = "lightgreen";
-                    lvlsearch.innerHTML = "¡La descarga de niveles ya está operativa!"
-                    Report += 1;
-                    console.log("level")
-                } else {
-                    lvlsearch.style.color = "red";
-                    lvlsearch.innerHTML = "¡La descarga de niveles no funciona!"
+                dateElement.textContent =
+                    "No se pudo obtener el estado del servidor.";
+
+                for (const name of Object.keys(serviceElements)) {
+                    setServiceState(name, "unknown");
                 }
-            } finally {
-                console.log("");
-            }
-            try{
-                const response = await fetch(
-                    "https://mute-tree-5cba.kebab67123.workers.dev/search",
-                    { cache: "no-store" }
-                )
 
-                const data = await response.json();
-                if (data.online) {
-                    lvlcheck.style.color = "lightgreen";
-                    lvlcheck.innerHTML = "¡La búsqueda de niveles ya está operativa!"
-                    Report += 1;
-                    console.log("level")
-                } else {
-                    lvlcheck.style.color = "red";
-                    lvlcheck.innerHTML = "¡La búsqueda de niveles no funciona!"
-                }
             } finally {
-                console.log("");
+                ifchecking = false;
             }
-        try{
-                const response = await fetch(
-                    "https://mute-tree-5cba.kebab67123.workers.dev/comments",
-                    { cache: "no-store" }
-                )
+        }
 
-                const data = await response.json();
-                if (data.online) {
-                    commentcheck.style.color = "lightgreen";
-                    commentcheck.innerHTML = "¡Los comentarios ya están operativos!"
-                    Report += 1;
-                    console.log("comment")
-                } else {
-                    lvlcheck.style.color = "red";
-                    lvlcheck.innerHTML = "¡Los comentarios no funcionan!"
-                }
-            } finally {
-                console.log("");
-            }
-            
-        
-        
-            try{
-                const response = await fetch(
-                    "https://mute-tree-5cba.kebab67123.workers.dev/account",
-                    { cache: "no-store" }
-                )
-
-                const data = await response.json();
-                if (data.online) {
-                    acccheck.style.color = "lightgreen";
-                    acccheck.innerHTML = "¡La búsqueda de cuentas ya está operativa!"
-                    Report += 1;
-                } else {
-                    acccheck.style.color = "red";
-                    acccheck.innerHTML = "¡La búsqueda de cuentas no funciona!"
-                }
-            } finally {
-                console.log("");
-            }
-            console.log(Report);
-            if (Report == 0){
-                statusBox.className = "status-box offline";
-                statusBox.innerText = "🔴 ¡Geometry Dash no funciona!";
-            }
-            if (Report == 1 || Report == 2 || Report == 3){
-                statusBox.className = "status-box offline";
-                statusBox.style.color = "orange";
-                statusBox.innerText = "🟠 ¡Geometry Dash está parcialmente caído!";
-            }
-            if (Report == 4 || Report == 5) {
-                statusBox.className = "status-box online";
-                statusBox.style.color = "lightgreen";
-                statusBox.innerText = "🟢 ¡Geometry Dash ya está operativo!";
-            }
-ifchecking = false
-        } else {}
-}
         function ttredirect() {
             window.location.href = "https://www.tiktok.com/@kebabfan22";
         }
@@ -796,6 +782,7 @@ ifchecking = false
 
         const languageButton =
             document.getElementById("languageButton");
+
         const languageMenu =
             document.getElementById("languageMenu");
 
